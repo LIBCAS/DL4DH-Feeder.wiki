@@ -1,5 +1,3 @@
-# Changelog
-
 ## v0.3.1
 - side menu for smaller screens
 - view for periodicals
