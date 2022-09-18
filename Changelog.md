@@ -1,3 +1,11 @@
+## v0.5.0
+
+- collections and browse pages added with sorting and filtering
+- share functionality and dialog added
+- print functionality and dialog added
+- searching within publication with / without nameTag hinting
+- responsiveness for very small screen resolutions improved (in search/browse part of the web)
+
 ## v0.4.1
 
 - tooltips login improved and positioning
