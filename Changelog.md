@@ -1,3 +1,12 @@
+## v0.6.0
+
+- export selected pages (JSON and CSV)
+- export selected publications
+- added searching in set of records on the left sidebar
+- basic OCR mode in zoomify view added
+- export parameters as text column in database
+- FIX: search api - do not group root pid, list as a facet to show all results
+
 ## v0.5.1
 
 - zoomify:
