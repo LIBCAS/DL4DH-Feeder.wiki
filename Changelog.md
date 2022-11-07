@@ -1,3 +1,8 @@
+## v0.6.1
+
+- homepage visited and newest enriched publication tiles added
+- multilanguage support and translations added
+
 ## v0.6.0
 
 - export selected pages (JSON and CSV)
