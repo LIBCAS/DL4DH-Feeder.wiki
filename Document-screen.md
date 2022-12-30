@@ -1,0 +1,5 @@
+Pro zobrazení podrobností o dokumentu a obrazových dat slouží kliknutí na požadovaný dokument ve výsledcích vyhledávání. Po levé straně se nachází výpis stránek dokumentu a nad ním vyhledávací řádek pro hledání v jeho plném textu. Levá část obrazovky slouží k přepínání mezi vyhledáváním v dokumentu a detaily o dokumentu. Kliknutím na vyčnívající pole s šipkou vpravo je možné levý postranní sloupec skrýt.
+
+Dokument je možné vytisknout, sdílet nebo stáhnout včetně souvisejících metadat. Po najetí kurzorem do dolní části obrazovky se ukáže nabídka s dalšími možnosti práce s dokumentem, jako je zvětšování, zmenšování, otočení stránky nebo roztažení stránky přes celou obrazovku. Pravou část obrazovky je také možné přepnout do režimu porovnávání a prohlížet si dva dokumenty vedle sebe. Při paralelním prohlížení dvou dokumentů se na pravé straně nacházejí podrobnosti o druhé publikaci. V prezentační části webové stránky lze zvolit i jiné způsoby zobrazení obsahu: dvě (po sobě jdoucí) strany téhož dokumentu ve formě obrázku, popř. rozpoznaného textu a kombinaci obrázku strany a rozpoznaného textu na téže stránce.
+
+![](assets/Document-screen-compare.png)

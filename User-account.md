@@ -1,0 +1,3 @@
+## Přihlášení k uživatelskému účtu
+
+Pro plnohodnotnou práci s DL4DH Feederem je nutné, aby se uživatel přihlásil, čímž získá jednak přístup k většímu množství funkcí, ale také k evidenci historie dotazů umožňující zjistit, zda v nastavení Feederu nebo v podkladových datech nedošlo od doby, kdy s Feederem naposledy pracoval, k nějaké změně. Přihlásí-li se badatel z výzkumné instituce prostřednictvím účtu své organizace, bude mít pro potřeby vytěžování textů a dat přístup nejen k dílům volným, ale i k dílům jinak chráněným autorským zákonem. Při přihlášení musí uživatel souhlasit s podmínkami použití systému, v nichž jsou vymezena práva a povinnosti uživatelů.

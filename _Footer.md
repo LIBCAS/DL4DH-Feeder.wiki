@@ -1,0 +1,1 @@
+NAKI II DG20P02OVV002: _DL4DH – vývoj nástrojů pro efektivnější využití a vytěžování dat z digitálních knihoven k posílení výzkumu digital humanities_

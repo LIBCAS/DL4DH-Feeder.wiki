@@ -1,0 +1,3 @@
+## Export dat
+
+Nalezené publikace, popř. jejich vybrané strany lze exportovat a stáhnout na zařízení badatele kvůli dalšímu zpracování. Po kliknutí na odpovídající tlačítko si uživatel v dialogu zvolí cílový formát exportu (TEXT, CSV/TSV, JSON, TEI nebo ALTO) a nastaví požadované parametry, které se u jednotlivých formátů částečně liší. Nedojde-li k omezení exportovaných částí, obsahují exportovaná data maximum dat, metadat i paradat získaných jak z původní digitální knihovny, tak v procesu obohacování.

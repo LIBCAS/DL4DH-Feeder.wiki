@@ -1,0 +1,11 @@
+Po vstupu do DL4DH Feederu se uživatel dostane na obrazovku s výsledky vyhledávání, případně s veškerým obsahem Feederu, pokud nebyl žádný vyhledávací výraz zadán. Vyhledávací pole v horní části obrazovky se využije při hledání dokumentů obsahujících rozpoznané entity identifikované ve fázi obohacování (např. geografické údaje, instituce či osoby); při zápisu podmínky našeptávač zobrazuje v tomto poli hodnoty, které jsou relevantní pro aktuálně vyfiltrovanou sadu dokumentů. Pokročilé vyhledávání slouží k formulování dotazu, který kombinuje více prohledávaných atributů, logické operátory a zástupné znaky.
+
+V levé části obrazovky se nacházejí fasety určené ke zpřesnění výsledku vyhledávání. Filtrovat je možné podle dostupnosti dokumentů, typu dokumentu (knihy, noviny a časopisy, hudebniny…), klíčových slov, autorů, geografických názvů, ale také podle dat získaných obohacením publikací (podle technických údajů o obrazovém dokumentu, softwaru použitém při digitalizaci aj.). Položky nabízené v rámci jednotlivých faset vycházejí z metadat o dokumentech v systémech Kramerius+ a Kramerius, a závisejí tedy na konkrétní digitální knihovně, nad níž jsou nástroje DL4DH nasazeny. Použité filtry omezující současné vyhledávání se řadí na začátek levého sloupce s fasetami. Kliknutím na konkrétní filtr ho lze zrušit. Na kombinaci dotazu a aplikovaných filtrů reaguje seznam publikací v hlavní části obrazovky. Nalezené dokumenty je potom možné řadit podle relevance či data vydání nebo abecedně podle titulu, autora apod.
+
+Ve výchozím nastavení jsou jednotlivé dokumenty prezentovány ve formě karet nabízejících základní bibliografické informace a náhledovou stránku dokumentu. 
+
+![](assets/Search-screen-tiles.png)
+
+Zobrazení je možné v záhlaví obrazovky přepnout do podoby tabulky nebo grafu, u něhož lze volit hodnoty vynesené na horizontální ose. Výsledky hledání lze zobrazit po celých publikacích nebo jednotlivých stranách s výskytem hledaného výrazu či pojmu. Kromě přepínání zobrazení je v horní části obrazovky dostupné také řazení vyhledaných položek a tlačítko pro export dat. Na jedné obrazovce se zobrazuje pouze omezené množství výsledků, k dalším je možné se dostat listováním pomocí šipek v pravém dolním rohu obrazovky.
+
+![](assets/Search-screen-graph.png)
