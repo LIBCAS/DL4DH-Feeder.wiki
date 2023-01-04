@@ -11,7 +11,7 @@
 ## Instalace
 
 * [Architektura a závislosti](Architecture-dependencies)
-* [Použité technologie(Used-technologies)
+* [Použité technologie](Used-technologies)
 * [Postup pro instalaci](Installation-guide)
 
 ---
