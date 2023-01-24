@@ -22,7 +22,7 @@
 
 * [Welcome screen / Úvodní obrazovka](Welcome-screen)
 * [Search screen / Vyhledávací rozhraní](Search-screen)
-* [Document viewer / Prohlížení dokumentů](Document-screen)
+* [Document viewer / Prohlížeč dokumentů](Document-screen)
 * [Data export / Export dat](Data-export)
 
 ## REST API
