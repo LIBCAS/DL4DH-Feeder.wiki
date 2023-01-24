@@ -10,9 +10,9 @@ By default, individual documents are presented as tabs offering basic bibliograp
 
 The display can be switched to a table or graph in the header of the screen, where values plotted on the horizontal axis can be selected. Search results can be displayed by entire publications or individual pages with the occurrence of the search term or concept. In addition to switching the view, a sort order of search items and a button for exporting data are also available at the top of the screen. Only a limited number of results are displayed on a single screen, and more can be accessed by scrolling using the arrows in the bottom right corner of the screen.
 
-![](assets/Search-screen-graph.png)
+![](assets/Search-screen-graph.png)  
 
-## Vyhledávací rozhraní
+## Vyhledávací rozhraní
 
 Po vstupu do DL4DH Feederu se uživatel dostane na obrazovku s výsledky vyhledávání, případně s veškerým obsahem Feederu, pokud nebyl žádný vyhledávací výraz zadán. Vyhledávací pole v horní části obrazovky se využije při hledání dokumentů obsahujících rozpoznané entity identifikované ve fázi obohacování (např. geografické údaje, instituce či osoby); při zápisu podmínky našeptávač zobrazuje v tomto poli hodnoty, které jsou relevantní pro aktuálně vyfiltrovanou sadu dokumentů. Pokročilé vyhledávání slouží k formulování dotazu, který kombinuje více prohledávaných atributů, logické operátory a zástupné znaky.
 
