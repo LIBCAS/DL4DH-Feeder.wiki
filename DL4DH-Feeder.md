@@ -1,3 +1,5 @@
 DL4DH Feeder
 
+The software solution connected to the digital libraries, operated in the Kramerius system, enables the search, selection and subsequent export of digital data (image data, OCR, metadata) both in its original form and in other formats, which facilitate, for instance, efficient machine processing. The DL4DH feeder is intended primarily for humanities-oriented researchers who gain the ability to mine data from digital libraries and further use computational methods for research that in the field of digital humanities.
+
 Softwarové řešení napojené na digitální knihovny, provozované v systému Kramerius umožní vyhledání, selekci a následný export digitálních dat (obrazová data, OCR, metadata) jak v původní podobě, tak v některém z dalších formátů, umožňujících mimo jiné také efektivní strojové zpracování. DL4DH feeder je určen primárně humanitně orientovaným vědcům, kteří získají možnost vytěžovat data z digitálních knihoven a dále využít výpočetní metody pro výzkum, který je řazen do oblasti digital humanities.

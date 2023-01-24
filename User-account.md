@@ -1,3 +1,7 @@
+## User account login
+
+In order to work with DL4DH Feeder at full capacity, it is necessary for the user to log in, which gives access to more functions, but also to the query history, which makes it possible to see if any changes have been made to the Feeder settings or the underlying data since the last time the user worked with Feeder. If a researcher from a research institution logs in with their organisation's account, they will have access to not only open access works but also works otherwise protected by copyright law for text and data mining purposes. When logging in, the user must agree to the terms of use of the system, which define the rights and obligations of users.
+
 ## Přihlášení k uživatelskému účtu
 
 Pro plnohodnotnou práci s DL4DH Feederem je nutné, aby se uživatel přihlásil, čímž získá jednak přístup k většímu množství funkcí, ale také k evidenci historie dotazů umožňující zjistit, zda v nastavení Feederu nebo v podkladových datech nedošlo od doby, kdy s Feederem naposledy pracoval, k nějaké změně. Přihlásí-li se badatel z výzkumné instituce prostřednictvím účtu své organizace, bude mít pro potřeby vytěžování textů a dat přístup nejen k dílům volným, ale i k dílům jinak chráněným autorským zákonem. Při přihlášení musí uživatel souhlasit s podmínkami použití systému, v nichž jsou vymezena práva a povinnosti uživatelů.

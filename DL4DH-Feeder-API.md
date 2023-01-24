@@ -1,4 +1,15 @@
-##	REST API
+##	Návod k použití API  
+
+- The researcher must first authenticate, i.e. log in via the `/api/login` call. The `/api/search` endpoint is used to search for relevant publications.
+- The endpoints at `/api/publications/{id}` are used to get an overview of the publications or their components (issues of periodicals, specific pages) available in the Kramerius+ system.
+- Endpoints at `/api/exports/` are used to 
+  - to get an overview of exported publications (`/api/exports/list`), 
+  - to start the export process with the required parameters (`/api/exports/{id}/csv`, etc.). 
+  - or to download the file that was created by exporting a publication (`/api/exports/download/{id}`).
+
+More detailed and up-to-date information about the REST API is available from the OpenAPI documentation URL of the form `https://{DL4DH-Feeder-instance-url}/swagger-ui/index.html?configUrl=/v3/api-docs/swagger-config`
+
+##	API Guide  
 
 - Badatel se musí nejprve autentifikovat, tj. přihlásit prostřednictvím volání `/api/login`. Pro vyhledání relevantních publikací slouží koncový bod `/api/search`.
 - Koncové body na adrese `/api/publications/{id}` slouží k získání přehledu o publikacích, popř. jejich součástí (čísel u periodik, konkrétních stran) dostupných v systému Kramerius+.
