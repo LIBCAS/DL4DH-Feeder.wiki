@@ -1,34 +1,34 @@
-# Obecné
+# General / Obecné
 
-[Úvodní stránka](Home)  
-[Co je DL4DH Feeder?](About)  
-[Verze](Changelog)  
-
----
-
-# Pro administrátory
-
-## Instalace
-
-* [Architektura a závislosti](Architecture-dependencies)
-* [Použité technologie](Used-technologies)
-* [Postup pro instalaci](Installation-guide)
+[Homepage / Úvodní stránka](Home)  
+[About DL4DH Feeder / Co je DL4DH Feeder?](About)  
+[Changelog / Historie verzí](Changelog)  
 
 ---
 
-# Pro uživatele
+# For administrators / Pro administrátory
 
-## Grafické uživatelské rozhraní
+## Installation / Instalace
 
-* [Úvodní obrazovka](Welcome-screen)
-* [Vyhledávací rozhraní](Search-screen)
-* [Prohlížení dokumentů](Document-screen)
-* [Export dat](Data-export)
+* [Architecture and dependencies / Architektura a závislosti](Architecture-dependencies)
+* [Technologies used / Použité technologie](Used-technologies)
+* [Installation guide / Postup pro instalaci](Installation-guide)
+
+---
+
+# For users / Pro uživatele
+
+## Graphical User Interface / Grafické uživatelské rozhraní
+
+* [Welcome screen / Úvodní obrazovka](Welcome-screen)
+* [Search screen / Vyhledávací rozhraní](Search-screen)
+* [Document viewer / Prohlížení dokumentů](Document-screen)
+* [Data export / Export dat](Data-export)
 
 ## REST API
 
-* [Návod k použití API](DL4DH-Feeder-API)
+* [API Guide / Návod k použití API](DL4DH-Feeder-API)
 
-## Uživatelský účet
+## User account / Uživatelský účet
 
-* [Uživatelský účet](Account)
+* [User account / Uživatelský účet](Account)
