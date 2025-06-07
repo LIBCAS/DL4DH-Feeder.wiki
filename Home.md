@@ -9,6 +9,10 @@ Na projektu spolupracují Knihovna AV ČR, v. v. i., Národní knihovna ČR, Mor
 
 Koordinátorem vývoje je Knihovna AV ČR, v. v. i., zastoupená Ing. Martinem Lhotákem, lhotak@knav.cz.
 
-Další informace a dokumentace k nástroji DL4DH Feeder jsou dispozici na https://github.com/LIBCAS/DL4DH-Feeder/wiki.
+Informace a dokumentace k nástroji DL4DH Feeder jsou dispozici na https://github.com/LIBCAS/DL4DH-Feeder/wiki.
+
+Produkční verze nástroje DL4DH Feeder je nasazena v Národní digitální knihovně na https://feeder.nkp.cz/ (nasazení nad dalšími knihovnami KNAV a MZK se připravuje).
 
 Souhrnná informace k projektu DL4DH je umístěna na https://github.com/LIBCAS/DL4DH
+
+
